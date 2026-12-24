@@ -1,0 +1,328 @@
+.faq-page {
+  background: #f5f8fb;
+  padding-top: 0;
+}
+
+.faq-page .bread-crumb {
+  background: transparent;
+  border: 0;
+  padding: 10px;
+  margin-bottom: 24px;
+}
+
+.faq-page .shop-crumb-banner {
+  position: relative;
+  min-height: 360px;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: var(--mainColor);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.faq-page .shop-crumb-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(5, 68, 122, 0.18) 0%, rgba(3, 28, 50, 0.55) 100%);
+  pointer-events: none;
+}
+
+.faq-page .shop-crumb-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 360px;
+  padding: 170px 0 40px;
+}
+
+.faq-page .shop-crumb-content h1 {
+  margin: 0 0 12px;
+  color: #fff;
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-shadow: 0 2px 16px rgba(0, 0, 0, 0.25);
+}
+
+.faq-page .shop-crumb-content p {
+  margin: 0 0 12px;
+  max-width: 640px;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 15px;
+}
+
+.faq-page .bread-crumb .breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  background: transparent;
+  font-size: 14px;
+}
+
+.faq-page .bread-crumb .breadcrumb li {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.faq-page .bread-crumb .breadcrumb a {
+  color: #fff;
+}
+
+.faq-page .bread-crumb .breadcrumb a:hover {
+  color: var(--hover);
+}
+
+.faq-page .bread-crumb .breadcrumb .mr_lr {
+  opacity: 0.7;
+  font-weight: 600;
+}
+
+.faq-page .bread-crumb .breadcrumb strong,
+.faq-page .bread-crumb .breadcrumb li:last-child {
+  color: var(--hover);
+  font-weight: 700;
+}
+
+.faq-page .page-faq {
+  padding: 0 0 56px;
+}
+
+.faq-page .page-title {
+  display: none;
+}
+
+.faq-page .panel-group .faq {
+  background: #fff;
+  border: 1px solid #e6eef5;
+  border-radius: 14px;
+  margin-bottom: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(5, 68, 122, 0.04);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.faq-page .panel-group .faq:last-child {
+  margin-bottom: 0;
+}
+
+.faq-page .panel-group .faq.active {
+  border-color: var(--mainColor);
+  box-shadow: 0 10px 24px rgba(5, 68, 122, 0.1);
+}
+
+.faq-page .panel-group .faq h4 {
+  position: relative;
+  margin: 0;
+  padding: 16px 52px 16px 18px;
+  color: var(--mainColor);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.45;
+  cursor: pointer;
+}
+
+.faq-page .panel-group .faq h4::after {
+  content: "+";
+  position: absolute;
+  top: 50%;
+  right: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #f5f8fb;
+  color: var(--mainColor);
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1;
+  transform: translateY(-50%);
+}
+
+.faq-page .panel-group .faq.active h4 {
+  color: var(--mainColor);
+}
+
+.faq-page .panel-group .faq.active h4::after {
+  content: "−";
+  background: var(--hover);
+  color: #fff;
+}
+
+.faq-page .panel-group .faq .content {
+  padding: 0 18px 18px;
+  color: #355064;
+  font-size: 15px;
+  line-height: 1.75;
+  border-top: 1px dashed #dce7f1;
+}
+
+.faq-page .panel-group .faq .content p {
+  margin: 12px 0 0;
+}
+
+.faq-page .panel-group .faq .content p:first-child {
+  margin-top: 14px;
+}
+
+.faq-page .panel-group .faq .content ul,
+.faq-page .panel-group .faq .content ol {
+  margin: 10px 0 0;
+  padding-left: 18px;
+}
+
+.faq-page .faq-empty {
+  background: #fff;
+  border: 1px dashed #d5e2ee;
+  border-radius: 12px;
+  padding: 28px 16px;
+  text-align: center;
+  color: #5b6d7d;
+}
+
+.faq-page .box_right_faq {
+  position: sticky;
+  top: 110px;
+}
+
+.faq-page .form-contact {
+  background: #fff;
+  border: 1px solid #e6eef5;
+  border-radius: 16px;
+  padding: 22px 20px;
+  box-shadow: 0 8px 24px rgba(5, 68, 122, 0.05);
+}
+
+.faq-page .box_muc_luc {
+  margin: 0 0 10px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--hover);
+  display: inline-block;
+  color: var(--mainColor);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.faq-page .form-contact .content-form {
+  display: block;
+  margin-bottom: 16px;
+  color: #5b6d7d;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.faq-page .form-contact .alert {
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+.faq-page .group_contact {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.faq-page .group_contact .form-control {
+  width: 100%;
+  height: auto;
+  min-height: 46px;
+  padding: 11px 14px;
+  border: 1px solid #d5e2ee;
+  border-radius: 12px;
+  background: #f8fbfe;
+  color: #23415c;
+  font-size: 14px;
+  box-shadow: none;
+}
+
+.faq-page .group_contact textarea.form-control {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.faq-page .group_contact .form-control::placeholder {
+  color: #8aa0b3;
+}
+
+.faq-page .group_contact .form-control:focus {
+  outline: none;
+  border-color: var(--mainColor);
+  background: #fff;
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--mainColor) 16%, transparent);
+}
+
+.faq-page .btn-lienhe {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  margin-top: 4px;
+  padding: 12px 18px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--hover);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.faq-page .btn-lienhe:hover {
+  background: var(--mainColor);
+  color: #fff;
+  transform: translateY(-1px);
+  box-shadow: 0 10px 22px rgba(5, 68, 122, 0.18);
+}
+
+.faq-page #js-global-alert {
+  display: none;
+}
+
+@media (max-width: 991px) {
+  .faq-page .shop-crumb-banner,
+  .faq-page .shop-crumb-content {
+    min-height: 240px;
+  }
+
+  .faq-page .shop-crumb-content {
+    padding: 28px 0 32px;
+  }
+
+  .faq-page .shop-crumb-content h1 {
+    font-size: 32px;
+  }
+
+  .faq-page .box_right_faq {
+    position: static;
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 767px) {
+  .faq-page .bread-crumb {
+    padding: 8px;
+    margin-bottom: 16px;
+  }
+
+  .faq-page .shop-crumb-content h1 {
+    font-size: 26px;
+  }
+
+  .faq-page .panel-group .faq h4 {
+    font-size: 15px;
+    padding-right: 46px;
+  }
+}
