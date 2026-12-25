@@ -3302,10 +3302,11 @@ img.lazyload {
 
 .main-widget {
   position: fixed;
-  right: 14px;
+  right: 4px;
   bottom: 20px;
   z-index: 1000;
-  top: auto !important; }
+  top: auto !important;
+  }
 
 .main-widge .img svg {
   width: 100%;
@@ -3331,8 +3332,9 @@ img.lazyload {
   padding: 17px;
   border-radius: 100%;
   background: var(--mainColor);
-  width: 60px;
-  height: 60px; }
+  width: 70px;
+  height: 70px;
+  }
 
 .main-icon {
   line-height: 0;
