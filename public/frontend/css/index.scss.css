@@ -28,8 +28,9 @@ section {
     overflow: hidden; }
   .section_slider .thumb-slider-text {
     position: absolute;
-    top: 50%;
-    transform: translate(0, -50%);
+    top: auto;
+    bottom: 52px;
+    transform: none;
     left: 0;
     width: 100%;
     margin: auto;
@@ -37,18 +38,21 @@ section {
     text-align: center;
     right: 0;
     align-items: center;
-    max-width: 1200px; }
+    max-width: 1200px;
+    z-index: 2; }
     @media (max-width: 1199px) {
       .section_slider .thumb-slider-text {
         max-width: 100%;
         padding: 10px;
-        top: 80%;
-        transform: translate(0, -80%); } }
+        top: auto;
+        bottom: 40px;
+        transform: none; } }
     @media (max-width: 767px) {
       .section_slider .thumb-slider-text {
         position: relative;
         top: auto;
-        transform: translate(0, 0%); } }
+        bottom: auto;
+        transform: none; } }
     .section_slider .thumb-slider-text .slider-text {
       text-align: center;
       color: #fff;

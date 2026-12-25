@@ -79,20 +79,6 @@
 							@if ($slideDesc !== '')
 							<span class="content">{!! $slideDesc !!}</span>
 							@endif
-							<a class="button" href="{{ $slideHref }}" title="{{ getLanguage('request_quote') }}">
-								{{ getLanguage('request_quote') }}
-								<div class="icon">
-									<svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" viewBox="0 0 50 50"
-										style="enable-background:new 0 0 50 50;" xml:space="preserve">
-										<g>
-											<path
-												d="M49.5,4.7c0-2.3-1.9-4.2-4.2-4.2l-38.1,0C4.9,0.5,3,2.4,3,4.7C3,7.1,4.9,9,7.2,9H41v33.8c0,2.3,1.9,4.2,4.2,4.2  c2.3,0,4.2-1.9,4.2-4.2V4.7z">
-											</path>
-											<polygon points="48.3,7.7 6.5,49.5 0.5,43.5 42.3,1.7  "></polygon>
-										</g>
-									</svg>
-								</div>
-							</a>
 						</div>
 					</div>
 					@endif
