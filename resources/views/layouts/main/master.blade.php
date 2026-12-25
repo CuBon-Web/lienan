@@ -74,7 +74,7 @@
 	<script src='/frontend/js/counterup.js' type='text/javascript'></script>
 	<link rel="preload" as='style' type="text/css" href="/frontend/css/bootstrap-4-3-min.css">
 	<link href='/frontend/css/bootstrap-4-3-min.css' rel='stylesheet' type='text/css' media='all' />
-	<link href='/frontend/css/main.scss.css?v=4' rel='stylesheet' type='text/css' media='all' />
+	<link href='/frontend/css/main.scss.css?v=6' rel='stylesheet' type='text/css' media='all' />
 
 	<link href='/frontend/css/index.scss.css?v=13' rel='stylesheet' type='text/css' media='all' />
 	<style>
@@ -406,7 +406,6 @@
 					<form accept-charset="UTF-8" action="{{ route('postcontact') }}" class="contact-form" method="post">
 						@csrf
 						<input type="hidden" name="redirect_url" value="{{ url()->current() }}">
-						<input type="hidden" name="mess" value="{{ getLanguage('send_request') }}">
 
 						<div class="form-signup clearfix">
 							<div class="group_contact row row-fix">
@@ -427,10 +426,10 @@
 										class="form-control form-control-lg" required value="{{ old('phone') }}" name="phone">
 								</fieldset>
 
-								<fieldset class="form-group form-group-textarea col-12 col-fix d-none">
+								<fieldset class="form-group form-group-textarea col-12 col-fix">
 									<label>{{ getLanguage('note_colon') }}</label>
-									<textarea placeholder="{{ getLanguage('note') }}" id="comment"
-										class="form-control content-area form-control-lg" rows="5"></textarea>
+									<textarea placeholder="{{ getLanguage('note') }}" id="comment" name="mess"
+										class="form-control content-area form-control-lg" rows="3">{{ old('mess') }}</textarea>
 								</fieldset>
 								<div class="submit col-12 col-fix">
 									<button type="submit" class="btn-primary button_45 btn button-style">{{ getLanguage('contact_now') }}

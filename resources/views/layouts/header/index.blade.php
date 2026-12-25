@@ -44,7 +44,7 @@
                <ul class="social">
 
                   <li>
-                     <a href="{{$setting->facebook}}" title="Facebook"><img width="32" height="32" title="Facebook"
+                     <a href="{{$setting->facebook}}" title="Facebook"><img width="40" height="40" title="Facebook"
                            class="lazyload"
                            src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsQAAA7EAZUrDhsAAAANSURBVBhXYzh8+PB/AAffA0nNPuCLAAAAAElFTkSuQmCC"
                            data-src="/frontend/images/facebook.webp"></a>
@@ -52,7 +52,7 @@
 
 
                   <li>
-                     <a href="" title="Youtube"><img width="32" height="32" title="Youtube" class="lazyload"
+                     <a href="{{$setting->fax}}" title="Youtube"><img width="40" height="40" title="Youtube" class="lazyload"
                            src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsQAAA7EAZUrDhsAAAANSURBVBhXYzh8+PB/AAffA0nNPuCLAAAAAElFTkSuQmCC"
                            data-src="/frontend/images/youtube.webp"></a>
                   </li>

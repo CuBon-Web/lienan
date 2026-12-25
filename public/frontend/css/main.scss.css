@@ -801,7 +801,11 @@ textarea {
     text-align: right; }
     .topbar .top-bar-right .social li {
       display: inline-block;
-      margin-right: 5px; }
+      margin-right: 6px; }
+      .topbar .top-bar-right .social li img {
+        width: 40px;
+        height: 40px;
+        display: block; }
       .topbar .top-bar-right .social li:hover {
         opacity: 0.8; }
 
@@ -3985,6 +3989,11 @@ img.lazyload {
   padding: 6px 10px;
   font-size: 13px;
   border: 1px solid var(--mainColor); }
+
+.form-datlich textarea {
+  height: 72px;
+  min-height: 72px;
+  resize: vertical; }
 
 .form-datlich .button-style {
   border: 0;
